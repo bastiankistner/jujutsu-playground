@@ -12,6 +12,8 @@ console.log(c);
  * this is a comment we added when it was still goodbye
  * more comments
  * and more
+ * 
+ * this is even better docs 
  */
 console.log("hello");
 
