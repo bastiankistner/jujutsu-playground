@@ -7,3 +7,7 @@ console.log(a + b);
 let c = a + b;
 
 console.log(c);
+
+console.log("goodbye");
+
+console.log('33');
