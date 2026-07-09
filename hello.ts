@@ -8,6 +8,9 @@ let c = a + b;
 
 console.log(c);
 
+/**
+ * this is a comment we added when it was still goodbye
+ */
 console.log("goodbye");
 
 console.log('33');
