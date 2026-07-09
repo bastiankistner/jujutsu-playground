@@ -22,5 +22,5 @@ function hello() {
 }
 
 function goodbye() {
-  console.log("goodbye");
+  console.log("goodbye 2");
 }
