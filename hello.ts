@@ -10,6 +10,7 @@ console.log(c);
 
 /**
  * this is a comment we added when it was still goodbye
+ * more comments
  */
 console.log("goodbye");
 
