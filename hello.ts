@@ -13,6 +13,14 @@ console.log(c);
  * more comments
  * and more
  */
-console.log("goodbye");
+console.log("hello");
 
 console.log('33');
+
+function hello() {
+  console.log("hello");
+}
+
+function goodbye() {
+  console.log("goodbye");
+}
